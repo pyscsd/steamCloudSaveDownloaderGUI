@@ -329,13 +329,14 @@ Steam є торговою маркою Valve Corporation.</translation>
     <message>
         <location filename="../dialogs.py" line="239"/>
         <source>Download Local Changes Only:</source>
-        <translation type="unfinished"></translation>
+        <translation>Завантажити лише локальні зміни:</translation>
     </message>
     <message>
         <location filename="../dialogs.py" line="242"/>
         <source>Only download game saves if it is recently played on local by checking localconfig.vdf.
 Enable if you only play games on this computer. Disable otherwise.</source>
-        <translation type="unfinished"></translation>
+        <translation>Завантажувати збереження лише для ігор, запущених локально (згідно з localconfig.vdf).
+Активуйте, якщо граєте лише на цьому ПК. В іншому разі вимкніть.</translation>
     </message>
     <message>
         <location filename="../dialogs.py" line="246"/>
@@ -395,12 +396,12 @@ Enable if you only play games on this computer. Disable otherwise.</source>
     <message>
         <location filename="../dialogs.py" line="35"/>
         <source>Session Expired</source>
-        <translation type="unfinished"></translation>
+        <translation>Сеанс завершено</translation>
     </message>
     <message>
         <location filename="../dialogs.py" line="36"/>
         <source>Failed to retrieve data from Steam. Please login again to refresh session.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдалося отримати дані зі Steam. Увійдіть знову, щоб поновити сеанс.</translation>
     </message>
 </context>
 <context>
