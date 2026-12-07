@@ -329,13 +329,14 @@ Steam 是 Valve 公司的商标。</translation>
     <message>
         <location filename="../dialogs.py" line="239"/>
         <source>Download Local Changes Only:</source>
-        <translation type="unfinished"></translation>
+        <translation>仅下载本机最近在玩游戏存档：</translation>
     </message>
     <message>
         <location filename="../dialogs.py" line="242"/>
         <source>Only download game saves if it is recently played on local by checking localconfig.vdf.
 Enable if you only play games on this computer. Disable otherwise.</source>
-        <translation type="unfinished"></translation>
+        <translation>通过检查 localconfig.vdf，仅在本地最近游玩过的情况下才下载游戏存档。
+仅当您只在此电脑上玩游戏时启用，否则请禁用。</translation>
     </message>
     <message>
         <location filename="../dialogs.py" line="246"/>
@@ -395,12 +396,12 @@ Enable if you only play games on this computer. Disable otherwise.</source>
     <message>
         <location filename="../dialogs.py" line="35"/>
         <source>Session Expired</source>
-        <translation type="unfinished"></translation>
+        <translation>会话已过期</translation>
     </message>
     <message>
         <location filename="../dialogs.py" line="36"/>
         <source>Failed to retrieve data from Steam. Please login again to refresh session.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法从 Steam 获取数据。请重新登录以刷新会话。</translation>
     </message>
 </context>
 <context>
