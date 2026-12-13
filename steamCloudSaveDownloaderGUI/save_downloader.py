@@ -80,8 +80,8 @@ class _save_downloader(QtCore.QObject):
         for game in p_target_game_list:
             if self.check_interrupt():
                 break
-            logger.info(f"Downlading {game['name']}")
-            self.set_status_bar_text.emit(self.tr(f"Downlading {game['name']} ({count} / {len(p_target_game_list)})"))
+            logger.info(f"Downloading {game['name']}")
+            self.set_status_bar_text.emit(self.tr(f"Downloading {game['name']} ({count} / {len(p_target_game_list)})"))
             self.set_status_bar_percent.emit(current_progress)
 
             self.downloader.download_game(game)
@@ -141,14 +141,14 @@ class _save_downloader(QtCore.QObject):
     def check_interrupt(self):
         interrupt = QtCore.QThread.currentThread().isInterruptionRequested()
         if interrupt:
-            logger.debug("(save_downloader) interrupt recieved")
+            logger.debug("(save_downloader) interrupt received")
         return interrupt
 
     def downloading_game_file_callback(self, p_game_name: str, p_file_name: str):
         if self.check_interrupt():
             logger.debug("Interrupt in file download callback")
             raise interupt_exception
-        self.set_status_bar_text.emit(self.tr(f"Downlading {p_game_name}: {p_file_name}"))
+        self.set_status_bar_text.emit(self.tr(f"Downloading {p_game_name}: {p_file_name}"))
 
     @QtCore.Slot()
     def do_job(self):
